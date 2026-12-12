@@ -1,11 +1,12 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
   <title>五行元素世界</title>
   <link rel="icon" type="image/jpeg" href="logo.jpg" />
   <link rel="apple-touch-icon" href="logo.jpg" />
+  <link rel="manifest" href="manifest.webmanifest" />
   <!-- 載入 Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
   <!-- 載入 QRCode.js 用於前端即時生成高清晰可掃描 QR Code -->
@@ -213,7 +214,7 @@
     }
 
     /* 響應式版面 */
-    html { -webkit-text-size-adjust: 100%; }
+    html { -webkit-text-size-adjust: 100%; touch-action: manipulation; }
     img, svg, canvas { max-width: 100%; }
     button, input { touch-action: manipulation; }
     #app-shell, #view-mole, #view-parkour, #view-pets, #view-gacha, #view-shelf { min-width: 0; }
