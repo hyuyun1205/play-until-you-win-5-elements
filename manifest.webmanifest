@@ -1,0 +1,17 @@
+{
+  "name": "五行元素世界",
+  "short_name": "五行元素世界",
+  "lang": "zh-TW",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FBF6EE",
+  "theme_color": "#FBF6EE",
+  "icons": [
+    {
+      "src": "logo.jpg",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}
